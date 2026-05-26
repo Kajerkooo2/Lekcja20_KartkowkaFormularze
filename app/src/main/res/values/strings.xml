@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">KartkowkaFormularze</string>
+    <string-array name="dates">
+        <item>Lipiec</item>
+        <item>Sierpień</item>
+    </string-array>
+</resources>
